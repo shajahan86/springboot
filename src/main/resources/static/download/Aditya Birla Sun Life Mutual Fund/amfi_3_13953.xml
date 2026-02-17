@@ -1,0 +1,628 @@
+<?xml version="1.0"?>
+<?mso-application progid="Excel.Sheet"?>
+<Workbook xmlns="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:o="urn:schemas-microsoft-com:office:office"
+ xmlns:x="urn:schemas-microsoft-com:office:excel"
+ xmlns:ss="urn:schemas-microsoft-com:office:spreadsheet"
+ xmlns:html="http://www.w3.org/TR/REC-html40">
+ <DocumentProperties xmlns="urn:schemas-microsoft-com:office:office">
+  <Author>Preksha Mehta</Author>
+  <LastAuthor>lenovo</LastAuthor>
+  <Created>2023-03-13T07:32:06Z</Created>
+  <LastSaved>2024-07-05T15:12:22Z</LastSaved>
+  <Version>15.00</Version>
+ </DocumentProperties>
+ <OfficeDocumentSettings xmlns="urn:schemas-microsoft-com:office:office">
+  <AllowPNG/>
+ </OfficeDocumentSettings>
+ <ExcelWorkbook xmlns="urn:schemas-microsoft-com:office:excel">
+  <WindowHeight>10635</WindowHeight>
+  <WindowWidth>28800</WindowWidth>
+  <WindowTopX>0</WindowTopX>
+  <WindowTopY>0</WindowTopY>
+  <ProtectStructure>False</ProtectStructure>
+  <ProtectWindows>False</ProtectWindows>
+ </ExcelWorkbook>
+ <Styles>
+  <Style ss:ID="Default" ss:Name="Normal">
+   <Alignment ss:Vertical="Bottom"/>
+   <Borders/>
+   <Font ss:FontName="Calibri" x:Family="Swiss" ss:Size="11" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat/>
+   <Protection/>
+  </Style>
+  <Style ss:ID="s59" ss:Name="Percent 2">
+   <NumberFormat ss:Format="0%"/>
+  </Style>
+  <Style ss:ID="s63">
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s64">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s65">
+   <Alignment ss:Vertical="Top"/>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s66">
+   <Alignment ss:Vertical="Top"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000" ss:Bold="1"/>
+  </Style>
+  <Style ss:ID="s67">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000" ss:Bold="1"/>
+  </Style>
+  <Style ss:ID="s68">
+   <Alignment ss:Vertical="Top"/>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#FF0000"/>
+  </Style>
+  <Style ss:ID="s69">
+   <Alignment ss:Horizontal="Center" ss:Vertical="Bottom"/>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s70">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s71">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s72">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s73">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+  </Style>
+  <Style ss:ID="s74">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+   <NumberFormat ss:Format="Medium Date"/>
+  </Style>
+  <Style ss:ID="s75" ss:Parent="s59">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior/>
+   <NumberFormat ss:Format="Percent"/>
+  </Style>
+  <Style ss:ID="s77">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s78">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s79">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top" ss:WrapText="1"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000"/>
+   <Interior/>
+  </Style>
+  <Style ss:ID="s82">
+   <Alignment ss:Horizontal="Left" ss:Vertical="Top"/>
+   <Borders>
+    <Border ss:Position="Bottom" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Left" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Right" ss:LineStyle="Continuous" ss:Weight="1"/>
+    <Border ss:Position="Top" ss:LineStyle="Continuous" ss:Weight="1"/>
+   </Borders>
+   <Font ss:FontName="Arial" x:Family="Swiss" ss:Color="#000000" ss:Bold="1"/>
+   <Interior/>
+  </Style>
+ </Styles>
+ <Worksheet ss:Name="ABSL CRIISL Broad Based Gilt ET">
+  <Table ss:ExpandedColumnCount="4" ss:ExpandedRowCount="82" x:FullColumns="1"
+   x:FullRows="1" ss:StyleID="s63">
+   <Column ss:StyleID="s69" ss:AutoFitWidth="0"/>
+   <Column ss:StyleID="s63" ss:Width="277.5"/>
+   <Column ss:StyleID="s64" ss:Width="335.25"/>
+   <Column ss:StyleID="s65" ss:AutoFitWidth="0" ss:Width="143.25"/>
+   <Row>
+    <Cell ss:StyleID="s63"/>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s66"/>
+    <Cell ss:StyleID="s66"/>
+    <Cell ss:StyleID="s67"/>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">SCHEME SUMMARY DOCUMENT</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">1</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fund Name</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Aditya Birla Sun Life CRISIL Broad Based Gilt ETF</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">2</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Option Names (Regular &amp; Direct)</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">Not Available</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="38.25">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">3</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fund Type</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">An open ended Debt Exchange Traded Fund tracking the CRISIL Broad Based Gilt Index. A relatively high interest rate risk and relatively low credit risk.</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">4</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Riskometer (At the time of Launch)</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Moderate</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">5</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Riskometer (as on Date)</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Moderate</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">6</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Category as Per SEBI Categorization Circular</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Other Scheme - Debt ETFs</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">7</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Potential Risk Class (as on date)</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">A-III</Data></Cell>
+   </Row>
+   <Row ss:AutoFitHeight="0" ss:Height="71.25">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">8</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Objective of the scheme</Data></Cell>
+    <Cell ss:StyleID="s72"><Data ss:Type="String">The investment objective of the Scheme is to generate returns corresponding to the total returns of the securities as represented by the CRISIL Broad Based Gilt Index before expenses, subject to tracking errors.&#10;The Scheme does not guarantee/indicate any returns. There is no assurance or guarantee that the investment objective of the Scheme will be achieved.</Data></Cell>
+   </Row>
+   <Row ss:Height="63.75">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">9</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Stated Asset Allocation</Data></Cell>
+    <Cell ss:StyleID="s73"><Data ss:Type="String">Under normal circumstances, the asset allocation of the Scheme will be as follows:&#10;Instruments forming part of the CRISIL Broad Based Gilt Index  - 95 to 100% &#10;T-Bills, cash and cash equivalent - 0 to 5% </Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">10</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Face Value</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">100</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">11</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">NFO Open Date</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="DateTime">2024-06-27T00:00:00.000</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">12</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">NFO Close date</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="DateTime">2024-07-04T00:00:00.000</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">13</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Allotment Date</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="DateTime">2024-07-05T00:00:00.000</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">14</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Reopen Date</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="DateTime">2024-07-10T00:00:00.000</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">15</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Maturity Date (For closed-end funds)</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">16</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Benchmark (Tier 1)</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">CRISIL Broad Based Gilt Index</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">17</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Benchmark (Tier 2)</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">18</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fund Manager I - Name</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Mr. Kaustubh Gupta</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fund Manager II - Name</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Mr. Harshil Suvarnkar </Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fund Manager III - Name</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">Mr. Vighnesh Gupta</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">19</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fund Manager I - Type (Primary/Comanage/Description)</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Comanage</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fund Manager II - Type (Primary/Comanage/Description)</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Comanage</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fund Manager III - Type (Primary/Comanage/Description)</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Comanage</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">20</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fund Manager I - From Date</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="DateTime">2024-07-05T00:00:00.000</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fund Manager II - From Date</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="DateTime">2024-07-05T00:00:00.000</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"/>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Fund Manager III - From Date</Data></Cell>
+    <Cell ss:StyleID="s74"><Data ss:Type="DateTime">2024-07-05T00:00:00.000</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:MergeDown="2" ss:StyleID="s70"><Data ss:Type="Number">21</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Actual Expense</Data></Cell>
+    <Cell ss:StyleID="s73"/>
+   </Row>
+   <Row>
+    <Cell ss:Index="2" ss:StyleID="s70"><Data ss:Type="String">Regular</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="Number">1.9E-3</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+   </Row>
+   <Row>
+    <Cell ss:Index="2" ss:StyleID="s70"><Data ss:Type="String">Direct</Data></Cell>
+    <Cell ss:StyleID="s75"><Data ss:Type="String" x:Ticked="1">-</Data></Cell>
+    <Cell ss:StyleID="s68"/>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">22</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Exit Load (if applicable)</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">NIL</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">23</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Custodian</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Citibank NA</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">24</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Auditor</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">M/s Deloitte Haskins &amp; Sells LLP</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">25</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Registrar</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Computer Age Management Services Limited</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">26</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">RTA Code (To be phased out)</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">27</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">Listing Details</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">National Stock Exchange of India Limited (NSE) and BSE Limited</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">28</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">ISINs</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">INF209KC1134</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">29</Data></Cell>
+    <Cell ss:StyleID="s67"><Data ss:Type="String">AMFI Codes (To be phased out)</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">152732</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s70"><Data ss:Type="Number">30</Data></Cell>
+    <Cell ss:StyleID="s70"><Data ss:Type="String">SEBI Codes</Data></Cell>
+    <Cell ss:StyleID="s71"><Data ss:Type="String">ABSL/O/O/DET/24/06/0159</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s67"><Data ss:Type="String">Investment Amount Details:</Data></Cell>
+    <Cell ss:StyleID="s67"/>
+    <Cell ss:StyleID="s67"/>
+   </Row>
+   <Row ss:Height="369.75" ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">31</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum Application Amount</Data></Cell>
+    <Cell ss:StyleID="s78"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">During New Fund Offer Period:</Font></B><Font
+       html:Color="#000000">&#10;Minimum of Rs. 1,000/- and in multiples of Rs. 100/- thereafter during the New Fund Offer period.&#10;</Font><B><Font
+        html:Color="#000000">During Ongoing Offer period:</Font></B><Font
+       html:Color="#000000">&#10;</Font><B><Font html:Color="#000000">For Subscription / Redemption of units directly with Mutual Fund:</Font></B><Font
+       html:Color="#000000">&#10;&#10;Subscription / Redemption facility directly with the Mutual Fund would be restricted to Market Makers and Large Investors.&#10;&#10;Units of the Scheme may be subscribed to / redeemed only in Creation Unit size &amp; in multiples thereof for market makers. Large investors can transact directly with the Fund for an amount greater than INR 25 crores.&#10;&#10;Market Makers and Large Investors may subscribe to/redeem the units of the Scheme on any business day directly with the Mutual Fund at applicable intra-day NAV, by depositing/receiving cash, value of which is equivalent to Creation Unit size.&#10;&#10;The Creation Unit size in case of Aditya Birla Sun Life CRISIL Broad Based Gilt ETF shall be 25,000 units and in multiples thereof.&#10;&#10;</Font><B><Font
+        html:Color="#000000">For Purchase / Sale of units through Stock Exchange:&#10;</Font></B><Font
+       html:Color="#000000">&#10;All categories of Investors may purchase/sell the units of the Scheme through the Stock Exchange on which the units of the Scheme are to be listed on any trading day in round lot of 1 (one) Unit at the prevailing listed price.&#10;No switch-ins/switch-outs shall be allowed under the Scheme on an ongoing basis.</Font></ss:Data></Cell>
+   </Row>
+   <Row ss:Height="25.5" ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">32</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum Application Amount in multiples of Rs.</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">Minimum of Rs. 1,000/- and in multiples of Rs. 100/- thereafter during the New Fund Offer period.</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">33</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum Additional Amount</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">34</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum Additional Amount in multiples of Rs.</Data></Cell>
+    <Cell ss:StyleID="s79"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:Height="102" ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">35</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum Redemption Amount in Rs.</Data></Cell>
+    <Cell ss:StyleID="s78"><ss:Data ss:Type="String"
+      xmlns="http://www.w3.org/TR/REC-html40"><B><Font html:Color="#000000">Market Makers:</Font></B><Font
+       html:Color="#000000"> Application for redemption of Units directly with the Fund in Creation Unit Size. &#10;</Font><B><Font
+        html:Color="#000000">Large Investors:</Font></B><Font html:Color="#000000"> Minimum amount of Rs. 25 crores for redeeming directly with the AMC.&#10;</Font><B><Font
+        html:Color="#000000">Other investors (including Market Maker and Large Investors:</Font></B><Font
+       html:Color="#000000"> Units of the Scheme can be redeemed (in lots of 1 Unit) during the trading hours at the prevailing listed price on all trading days on the NSE and BSE on which the Units will be listed.</Font></ss:Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">36</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum Redemption Amount in Units</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">37</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum Balance Amount (if applicable)</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">38</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum Balance Amount in units (if applicable)</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">39</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Max Investment Amount</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">40</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum Switch Amount (if applicable)</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">41</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum Switch units</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">42</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Switch Multiple Amount (if applicable)</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">43</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Switch Multiple Units (if applicable)</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">44</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Max Switch Amount</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">45</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Max Switch Units (if applicable)</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">46</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Swing Pricing (if applicable)</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">47</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Segragated Portfolio (if applicable)</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:MergeAcross="2" ss:StyleID="s82"><Data ss:Type="String">SIP Details*</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">48</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Frequency</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">49</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum amount</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">50</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">In multiple of</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">51</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum Instalments</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">52</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Dates</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">53</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Maximum Amount (if any)</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:MergeAcross="2" ss:StyleID="s82"><Data ss:Type="String">STP Details*</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">54</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Frequency</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">55</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum amount</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">56</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">In multiple of</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">57</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum Instalments</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">58</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Dates</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">59</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Maximum Amount (if any)</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:MergeAcross="2" ss:StyleID="s82"><Data ss:Type="String">SWP Details*</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">60</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Frequency</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">61</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum amount</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">62</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">In multiple of</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">63</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Minimum Instalments</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">64</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Dates</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:StyleID="s65">
+    <Cell ss:StyleID="s77"><Data ss:Type="Number">65</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">Maximum Amount (if any)</Data></Cell>
+    <Cell ss:StyleID="s77"><Data ss:Type="String">NA</Data></Cell>
+   </Row>
+   <Row ss:Index="82" ss:StyleID="s65">
+    <Cell ss:StyleID="s64"><Data ss:Type="String">*Not Applicable</Data></Cell>
+    <Cell ss:StyleID="s63"/>
+    <Cell ss:StyleID="s64"/>
+   </Row>
+  </Table>
+  <WorksheetOptions xmlns="urn:schemas-microsoft-com:office:excel">
+   <PageSetup>
+    <Header x:Margin="0.3"/>
+    <Footer x:Margin="0.3"/>
+    <PageMargins x:Bottom="0.75" x:Left="0.7" x:Right="0.7" x:Top="0.75"/>
+   </PageSetup>
+   <FitToPage/>
+   <Print>
+    <ValidPrinterInfo/>
+    <Scale>43</Scale>
+    <HorizontalResolution>600</HorizontalResolution>
+    <VerticalResolution>600</VerticalResolution>
+   </Print>
+   <Selected/>
+   <TopRowVisible>54</TopRowVisible>
+   <Panes>
+    <Pane>
+     <Number>3</Number>
+     <ActiveRow>10</ActiveRow>
+     <ActiveCol>2</ActiveCol>
+    </Pane>
+   </Panes>
+   <ProtectObjects>False</ProtectObjects>
+   <ProtectScenarios>False</ProtectScenarios>
+  </WorksheetOptions>
+ </Worksheet>
+</Workbook>
